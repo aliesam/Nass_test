@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NASS_BackEnd", "..\NASS_BackEnd\NASS_BackEnd.csproj", "{E8F5584A-4061-4002-9653-5E3B7556CB3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nass__Frontend", "..\Nass__Frontend\Nass__Frontend.csproj", "{B45912A0-6FFC-482C-A2FA-0A8E0C379014}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8F5584A-4061-4002-9653-5E3B7556CB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8F5584A-4061-4002-9653-5E3B7556CB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8F5584A-4061-4002-9653-5E3B7556CB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8F5584A-4061-4002-9653-5E3B7556CB3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B45912A0-6FFC-482C-A2FA-0A8E0C379014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B45912A0-6FFC-482C-A2FA-0A8E0C379014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B45912A0-6FFC-482C-A2FA-0A8E0C379014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B45912A0-6FFC-482C-A2FA-0A8E0C379014}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FDAD3999-EF1E-44F2-AC6C-1198360AE64F}
+	EndGlobalSection
+EndGlobal
