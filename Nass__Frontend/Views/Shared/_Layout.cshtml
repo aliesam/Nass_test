@@ -1,0 +1,387 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Nass__Frontend</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Nass__Frontend.styles.css" asp-append-version="true" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <style>
+        body {
+            padding-top: 70px;
+        }
+    </style>
+    <script src="~/js/bootstrap.min.js"></script>
+    <link href="~/bootstrap-3.3.7-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="~/js/jquery-3.3.1.min.js"></script>
+
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            width: 100%;
+            background: #7F7FD5;
+            background: -webkit-linear-gradient(to right, #f7fafa, #ebf0fa, #f7fafa);
+            background: linear-gradient(to right, #f3f8f8, #eeeefc, #f3f8f8);
+        }
+
+
+        main {
+            background: #7F7FD5;
+            background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+            background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+        }
+    </style>
+   
+
+</head>
+
+
+
+<body>
+    @using Microsoft.AspNetCore.Mvc;
+    @using Microsoft.AspNetCore.Http;
+
+
+    <div class="container-fluid  contacts_body  ">
+
+
+        <div class="navbar-left">
+            <div id="main">
+
+                <span style="        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        border-radius: 5px 5px;
+        padding-left: 10px;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 10px;
+        background: #7F7FD5;
+        background: -webkit-linear-gradient(to right, rgba(65, 201, 134, 0.30), rgba(56, 192, 245, 0.51), rgba(2, 122, 213, 0.55));
+        background: linear-gradient(to right, rgba(65, 201, 134, 0.30), rgba(56, 192, 245, 0.51), rgba(2, 122, 213, 0.55));
+        cursor: pointer" onclick="openNav()">&#9776;Menu</span>
+            </div>
+        </div>
+
+    </div>
+    <div style="background:#ffffff">
+        <div id="mySidenav" class="sidenav" style="padding-bottom: 40px;">
+
+            <a href="javascript:void(0)" class="closebtn " onclick="closeNav()">
+
+                <i class="fas fa-times-circle" style="width:30px;height:30px ;color:#f5563b">
+
+                </i>
+            </a>
+
+            <nav id="site-navigation" class="main-navigation top-bar sticky is-at-top is-stuck shrink-handle" role="navigation">
+
+
+
+                <ul class="nav flex-column" style="padding:5px; border:2px;border-color:#2f408e; border-radius: 5%; ">
+                    <li class="nav-item " style="width:100%">
+                        <a href="~/Login/_login/" style="text-align:center; ">
+                            <i class="far fa-id-card " style="width:50px;height:50px"></i>
+                                <span style="color: black;font-family: 'Times New Roman', Times, serif;font-weight: bold; font-size: medium;">
+                                    Login/Logout
+                                </span>
+                            
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+                <hr style="background-color:#2f408e" />
+
+                <div class="navbar navbar-expand-lg navbar-dark unique-color">
+                   
+                        <ul class="nav flex-column" style="padding:5px; ">
+
+                            
+                            <li class="nav-item" style=" width: 100%">
+                                <a class="nav-link" href="~/Task_/Index">
+                                    <i class="fas fa-cash-register" style="width:20px;height:20px;color:dodgerblue"></i>
+                                    <span style="color: black;font-family: 'Times New Roman', Times, serif;font-weight: bold; font-size: medium;">
+                                        Tasks
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="nav-item" style=" width: 100%">
+                                <a class="nav-link" href="~/Users/Index">
+                                    <i class="fas fa-user-edit" style="width:20px;height:20px;color:dodgerblue"></i>
+                                    <span style="color: black;font-family: 'Times New Roman', Times, serif;font-weight: bold; font-size: medium;">
+                                        Users
+                                    </span>
+                                </a>
+                            </li>
+                            
+                     
+    </ul>
+
+
+
+
+
+                   
+                </div>
+
+
+
+            </nav>
+
+        </div>
+    </div>
+
+    <div class=" container-fluid img-fluid " style="padding:20px">
+        @RenderBody()
+        <hr />
+        <footer class="tablink1 col-lg-12 col-md-12 col-sm-12" style="padding:10px">
+
+            <span class="col-lg-2 col-md-2 col-sm-2">&copy; @DateTime.Now.Year - NASS </span>
+            <div style="direction:rtl">
+                <span><img style="height:23px;" src="~/img/nassiraq_logo.jpeg" /></span>
+
+            </div>
+
+        </footer>
+    </div>
+
+    <script src="~/fontawesome-free-5.13.1-web/js/all.js"></script>
+    <script src="~/fontawesome-free-5.13.1-web/js/all.min.js"></script>
+    <script src="~/fontawesome-free-5.13.1-web/js/brands.js"></script>
+    <script src="~/fontawesome-free-5.13.1-web/js/brands.min.js"></script>
+    <script src="~/fontawesome-free-5.13.1-web/js/fontawesome.js"></script>
+    <script src="~/fontawesome-free-5.13.1-web/js/fontawesome.min.js"></script>
+    <link href="~/fontawesome-free-5.13.1-web/css/fontawesome.min.css" rel="stylesheet" />
+    <link href="~/fontawesome-free-5.13.1-web/css/fontawesome.css" rel="stylesheet" />
+    <link href="~/fontawesome-free-5.13.1-web/css/all.css" rel="stylesheet" />
+    @RenderSection("Styles", required: false)
+</body>
+</html>
+
+<style>
+    .btn-ali {
+        padding: 0px;
+    }
+
+    tr:nth-child(even) {
+        background-color: rgba(189, 227, 255, 0.25)
+    }
+
+    div.scrollmenu {
+        overflow: auto;
+        white-space: nowrap;
+    }
+
+        div.scrollmenu a {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            text-decoration: none;
+        }
+
+            div.scrollmenu a:hover {
+                background-color: #777;
+            }
+
+    .vertical-menu {
+        height: 300px;
+        overflow-y: auto;
+    }
+
+        .vertical-menu a {
+            color: black;
+            display: block;
+            padding: 12px;
+            text-decoration: none;
+        }
+
+            .vertical-menu a:hover {
+                background-color: #ccc;
+            }
+
+            .vertical-menu a.active {
+                background-color: #4CAF50;
+                color: white;
+            }
+
+    .container {
+        min-height: 300px;
+    }
+
+    .tablink1 {
+        font-size: x-large;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: Tajawal;
+        font-weight: bold;
+        color: black;
+        background: #777;
+        background: -webkit-linear-gradient(to right, rgba(60, 194, 124, 0.60), rgba(51, 192, 238, 0.58), rgba(2, 123, 213, 0.55));
+        background: linear-gradient(to right, rgba(60, 194, 124, 0.60), rgba(51, 192, 238, 0.58), rgba(2, 123, 213, 0.55));
+    }
+
+    .img-fluid {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .sidenav {
+        height: 100%;
+        width: 0;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        background: #7F7FD5;
+        background: -webkit-linear-gradient(to right, #fff, #dfdffa, #c6d0ff);
+        background: linear-gradient(to right, #f6f5f5, #f3f8f8, #f7fafa);
+        overflow-x: hidden;
+        transition: 0.5s;
+        padding-top: 60px;
+    }
+
+        .sidenav a {
+            padding: 8px 8px 8px 32px;
+            text-decoration: none;
+            font-size: 25px;
+            color: #030303;
+            display: block;
+            transition: 0.3s;
+        }
+
+            .sidenav a:hover {
+                color: #2f408e;
+            }
+
+        .sidenav .closebtn {
+            position: absolute;
+            top: 0;
+            color: black;
+            right: 25px;
+            font-size: 36px;
+            margin-left: 50px;
+        }
+
+    #main {
+        transition: margin-left .5s;
+        padding: 16px;
+    }
+
+
+
+    .sidebar {
+        height: 100%;
+        width: 160px;
+        position: fixed;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        background-color: #111;
+        overflow-x: hidden;
+        padding-top: 16px;
+    }
+
+        .sidebar a {
+            padding: 6px 8px 6px 16px;
+            text-decoration: none;
+            font-size: 20px;
+            color: #818181;
+            display: block;
+        }
+
+            .sidebar a:hover {
+                color: #be0808;
+            }
+
+    .main {
+        margin-left: 160px; /* Same as the width of the sidenav */
+        padding: 0px 10px;
+    }
+
+    body, html {
+        height: 100%;
+        margin: 0;
+        width: 100%;
+        background: #7F7FD5;
+        background: -webkit-linear-gradient(to right, #f7fafa, #ebf0fa, #f7fafa);
+        background: linear-gradient(to right, #f3f8f8, #eeeefc, #f3f8f8);
+    }
+
+    .nav-link:hover {
+        background: -webkit-linear-gradient(to right, rgba(65, 201, 134, 0.30), rgba(56, 192, 245, 0.51), rgba(2, 122, 213, 0.55));
+        background: linear-gradient(to right, rgba(65, 201, 134, 0.30), rgba(56, 192, 245, 0.51), rgba(2, 122, 213, 0.55));
+    }
+
+    main {
+        background: #7F7FD5;
+        background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+        background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+    }
+</style>
+
+
+<script>
+    function openNav() {
+        document.getElementById("mySidenav").style.width = "260px";
+        document.getElementById("main").style.marginLeft = "260px";
+        document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+    }
+
+    function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+        document.body.style.backgroundColor = "white";
+    }
+</script>
+
+@* <body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">Nass__Frontend</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Login" asp-action="_login">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - Nass__Frontend - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body> *@
+ 
